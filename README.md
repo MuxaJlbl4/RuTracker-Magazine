@@ -10,7 +10,7 @@
 	- 🦊 Firefox 🎨 Chrome 🪟 Edge ⭕ Opera: 🐒 [Tampermonkey](https://www.tampermonkey.net)
 	- 🧭 Safari: 📝 [Userscripts](https://github.com/quoid/userscripts)
 2. Для Chromium браузеров необходимо: ["Разрешить userscript'ы"](https://www.tampermonkey.net/faq.php?locale=ru#Q209)
-3. Установить скрипт по ссылке, или вручную: [RuTracker Magazine](https://github.com/MuxaJlbl4/RuTracker-Magazine/raw/main/RuTracker-Magazine.js)
+3. Установить скрипт по ссылке, или вручную: [RuTracker Magazine](https://github.com/MuxaJlbl4/RuTracker-Magazine/raw/main/RuTracker-Magazine.user.js)
 
 ## Скриншоты
 

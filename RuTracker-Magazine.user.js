@@ -7,8 +7,8 @@
 // @homepage     https://github.com/MuxaJlbl4/RuTracker-Magazine
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=rutracker.org
 // @match        https://rutracker.org/forum/tracker.php*
-// @updateURL    https://github.com/MuxaJlbl4/RuTracker-Magazine/raw/main/RuTracker-Magazine.js
-// @downloadURL  https://github.com/MuxaJlbl4/RuTracker-Magazine/raw/main/RuTracker-Magazine.js
+// @updateURL    https://github.com/MuxaJlbl4/RuTracker-Magazine/raw/main/RuTracker-Magazine.user.js
+// @downloadURL  https://github.com/MuxaJlbl4/RuTracker-Magazine/raw/main/RuTracker-Magazine.user.js
 // @source       https://chat.deepseek.com
 // @grant        GM_xmlhttpRequest
 // @grant        GM_setValue
